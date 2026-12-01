@@ -12,11 +12,7 @@
 
 	<xsl:template match="course">
     	<h2><xsl:value-of select="title"/></h2>
-    	<xsl:apply-templates select="keywords/keyword"/>
 	</xsl:template>
 
-	<xsl:template match="keyword">
-  	  <item><xsl:value-of select="."/></item>
-	</xsl:template>
 
 </xsl:stylesheet>
